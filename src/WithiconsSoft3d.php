@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsSoft3d: string
 {
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:a-arrow-down */
+    case AArrowDown = 'withicons-soft3d:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:a-arrow-up */
+    case AArrowUp = 'withicons-soft3d:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:a-large-small */
     case ALargeSmall = 'withicons-soft3d:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:abacus */
+    case Abacus = 'withicons-soft3d:abacus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:accessibility */
     case Accessibility = 'withicons-soft3d:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:alarm-clock-off */
     case AlarmClockOff = 'withicons-soft3d:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-soft3d:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:alert-circle */
     case AlertCircle = 'withicons-soft3d:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:angry */
     case Angry = 'withicons-soft3d:angry';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ant */
+    case Ant = 'withicons-soft3d:ant';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:aperture */
     case Aperture = 'withicons-soft3d:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:armchair */
     case Armchair = 'withicons-soft3d:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-big-down */
+    case ArrowBigDown = 'withicons-soft3d:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-big-left */
+    case ArrowBigLeft = 'withicons-soft3d:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-big-right */
+    case ArrowBigRight = 'withicons-soft3d:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-big-up */
     case ArrowBigUp = 'withicons-soft3d:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-soft3d:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-down-up */
+    case ArrowDownUp = 'withicons-soft3d:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-left */
     case ArrowLeft = 'withicons-soft3d:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-right */
     case ArrowRight = 'withicons-soft3d:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-right-left */
+    case ArrowRightLeft = 'withicons-soft3d:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-soft3d:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-soft3d:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:avocado */
+    case Avocado = 'withicons-soft3d:avocado';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:award */
     case Award = 'withicons-soft3d:award';
 
@@ -298,14 +331,26 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-soft3d:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-help */
+    case BadgeHelp = 'withicons-soft3d:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-info */
     case BadgeInfo = 'withicons-soft3d:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-minus */
+    case BadgeMinus = 'withicons-soft3d:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-percent */
     case BadgePercent = 'withicons-soft3d:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-plus */
+    case BadgePlus = 'withicons-soft3d:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:badge-x */
     case BadgeX = 'withicons-soft3d:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:baggage-claim */
+    case BaggageClaim = 'withicons-soft3d:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:baguette */
     case Baguette = 'withicons-soft3d:baguette';
@@ -327,6 +372,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:banknote */
     case Banknote = 'withicons-soft3d:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-soft3d:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:barcode */
     case Barcode = 'withicons-soft3d:barcode';
@@ -363,6 +411,12 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bed */
     case Bed = 'withicons-soft3d:bed';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bed-double */
+    case BedDouble = 'withicons-soft3d:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bed-single */
+    case BedSingle = 'withicons-soft3d:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bee */
     case Bee = 'withicons-soft3d:bee';
@@ -412,11 +466,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:black-cat */
     case BlackCat = 'withicons-soft3d:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:blinds */
+    case Blinds = 'withicons-soft3d:blinds';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:blocks */
     case Blocks = 'withicons-soft3d:blocks';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bluetooth */
     case Bluetooth = 'withicons-soft3d:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bluetooth-connected */
+    case BluetoothConnected = 'withicons-soft3d:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bluetooth-off */
     case BluetoothOff = 'withicons-soft3d:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:book */
     case Book = 'withicons-soft3d:book';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:book-heart */
+    case BookHeart = 'withicons-soft3d:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:book-marked */
     case BookMarked = 'withicons-soft3d:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:boxes */
     case Boxes = 'withicons-soft3d:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:boxing-glove */
+    case BoxingGlove = 'withicons-soft3d:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:braces */
     case Braces = 'withicons-soft3d:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:briefcase-medical */
     case BriefcaseMedical = 'withicons-soft3d:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:bring-to-front */
+    case BringToFront = 'withicons-soft3d:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:broom */
     case Broom = 'withicons-soft3d:broom';
@@ -517,11 +586,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cable */
     case Cable = 'withicons-soft3d:cable';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cable-car */
+    case CableCar = 'withicons-soft3d:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cactus */
     case Cactus = 'withicons-soft3d:cactus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cake */
     case Cake = 'withicons-soft3d:cake';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cake-slice */
+    case CakeSlice = 'withicons-soft3d:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calculator */
     case Calculator = 'withicons-soft3d:calculator';
@@ -535,8 +610,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calendar-clock */
     case CalendarClock = 'withicons-soft3d:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calendar-cog */
+    case CalendarCog = 'withicons-soft3d:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calendar-dates */
+    case CalendarDates = 'withicons-soft3d:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calendar-days */
     case CalendarDays = 'withicons-soft3d:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calendar-fold */
+    case CalendarFold = 'withicons-soft3d:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:calendar-heart */
     case CalendarHeart = 'withicons-soft3d:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:camera-off */
     case CameraOff = 'withicons-soft3d:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:camera-plus */
+    case CameraPlus = 'withicons-soft3d:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:candy */
     case Candy = 'withicons-soft3d:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:car-front */
     case CarFront = 'withicons-soft3d:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:caravan */
+    case Caravan = 'withicons-soft3d:caravan';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:carrot */
     case Carrot = 'withicons-soft3d:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cash-register */
     case CashRegister = 'withicons-soft3d:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cassette-tape */
+    case CassetteTape = 'withicons-soft3d:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cast */
     case Cast = 'withicons-soft3d:cast';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:castle */
+    case Castle = 'withicons-soft3d:castle';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cat */
     case Cat = 'withicons-soft3d:cat';
@@ -634,6 +730,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-soft3d:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-bubble */
+    case ChartBubble = 'withicons-soft3d:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-candlestick */
     case ChartCandlestick = 'withicons-soft3d:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-gantt */
     case ChartGantt = 'withicons-soft3d:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-histogram */
+    case ChartHistogram = 'withicons-soft3d:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-line */
     case ChartLine = 'withicons-soft3d:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-pie */
     case ChartPie = 'withicons-soft3d:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-radar */
+    case ChartRadar = 'withicons-soft3d:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-scatter */
     case ChartScatter = 'withicons-soft3d:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-spline */
     case ChartSpline = 'withicons-soft3d:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-treemap */
+    case ChartTreemap = 'withicons-soft3d:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chart-waterfall */
+    case ChartWaterfall = 'withicons-soft3d:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:check */
     case Check = 'withicons-soft3d:check';
@@ -717,6 +828,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chevrons-up-down */
     case ChevronsUpDown = 'withicons-soft3d:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chili */
+    case Chili = 'withicons-soft3d:chili';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:chinese-knot */
     case ChineseKnot = 'withicons-soft3d:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:clock-check */
     case ClockCheck = 'withicons-soft3d:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:clock-plus */
+    case ClockPlus = 'withicons-soft3d:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:close */
     case Close = 'withicons-soft3d:close';
 
@@ -853,8 +970,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cloud-lightning */
     case CloudLightning = 'withicons-soft3d:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cloud-lock */
+    case CloudLock = 'withicons-soft3d:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cloud-moon */
     case CloudMoon = 'withicons-soft3d:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-soft3d:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cloud-off */
     case CloudOff = 'withicons-soft3d:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:contact */
     case Contact = 'withicons-soft3d:contact';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:contact-round */
+    case ContactRound = 'withicons-soft3d:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:contactless */
     case Contactless = 'withicons-soft3d:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:copy-check */
     case CopyCheck = 'withicons-soft3d:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:copy-plus */
+    case CopyPlus = 'withicons-soft3d:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:corner-down-left */
     case CornerDownLeft = 'withicons-soft3d:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:corner-up-right */
     case CornerUpRight = 'withicons-soft3d:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cow */
+    case Cow = 'withicons-soft3d:cow';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:cpu */
     case Cpu = 'withicons-soft3d:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:crown */
     case Crown = 'withicons-soft3d:crown';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:crutch */
+    case Crutch = 'withicons-soft3d:crutch';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:crystal-ball */
     case CrystalBall = 'withicons-soft3d:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:dollar-sign */
     case DollarSign = 'withicons-soft3d:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:dolphin */
+    case Dolphin = 'withicons-soft3d:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:donut */
     case Donut = 'withicons-soft3d:donut';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:door-closed */
     case DoorClosed = 'withicons-soft3d:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:door-lock */
+    case DoorLock = 'withicons-soft3d:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:door-open */
     case DoorOpen = 'withicons-soft3d:door-open';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:download */
     case Download = 'withicons-soft3d:download';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:drafting-compass */
+    case DraftingCompass = 'withicons-soft3d:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:drag-handle */
     case DragHandle = 'withicons-soft3d:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:droplet */
     case Droplet = 'withicons-soft3d:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:droplet-off */
+    case DropletOff = 'withicons-soft3d:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:droplets */
     case Droplets = 'withicons-soft3d:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:egg */
     case Egg = 'withicons-soft3d:egg';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:egg-fried */
+    case EggFried = 'withicons-soft3d:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:elephant */
+    case Elephant = 'withicons-soft3d:elephant';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:eraser */
     case Eraser = 'withicons-soft3d:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:fence */
     case Fence = 'withicons-soft3d:fence';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ferris-wheel */
+    case FerrisWheel = 'withicons-soft3d:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file */
     case File = 'withicons-soft3d:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-audio */
     case FileAudio = 'withicons-soft3d:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-badge */
+    case FileBadge = 'withicons-soft3d:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-box */
+    case FileBox = 'withicons-soft3d:file-box';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-chart */
     case FileChart = 'withicons-soft3d:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-down */
     case FileDown = 'withicons-soft3d:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-heart */
+    case FileHeart = 'withicons-soft3d:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-image */
     case FileImage = 'withicons-soft3d:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-json */
     case FileJson = 'withicons-soft3d:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-key */
+    case FileKey = 'withicons-soft3d:file-key';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-lock */
     case FileLock = 'withicons-soft3d:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-question */
     case FileQuestion = 'withicons-soft3d:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-scan */
+    case FileScan = 'withicons-soft3d:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-search */
     case FileSearch = 'withicons-soft3d:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-signature */
+    case FileSignature = 'withicons-soft3d:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-spreadsheet */
     case FileSpreadsheet = 'withicons-soft3d:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-symlink */
+    case FileSymlink = 'withicons-soft3d:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-terminal */
+    case FileTerminal = 'withicons-soft3d:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-text */
     case FileText = 'withicons-soft3d:file-text';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-up */
     case FileUp = 'withicons-soft3d:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-user */
+    case FileUser = 'withicons-soft3d:file-user';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:file-video */
     case FileVideo = 'withicons-soft3d:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:fingerprint */
     case Fingerprint = 'withicons-soft3d:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:fire-extinguisher */
+    case FireExtinguisher = 'withicons-soft3d:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:firecracker */
     case Firecracker = 'withicons-soft3d:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:fish */
     case Fish = 'withicons-soft3d:fish';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:fishing-rod */
+    case FishingRod = 'withicons-soft3d:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:flag */
     case Flag = 'withicons-soft3d:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:flask-conical */
     case FlaskConical = 'withicons-soft3d:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:flask-round */
+    case FlaskRound = 'withicons-soft3d:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:flip-horizontal */
     case FlipHorizontal = 'withicons-soft3d:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:flower */
     case Flower = 'withicons-soft3d:flower';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:flower-2 */
+    case Flower_2 = 'withicons-soft3d:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder */
     case Folder = 'withicons-soft3d:folder';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-archive */
+    case FolderArchive = 'withicons-soft3d:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-check */
     case FolderCheck = 'withicons-soft3d:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-closed */
+    case FolderClosed = 'withicons-soft3d:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-code */
+    case FolderCode = 'withicons-soft3d:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-cog */
+    case FolderCog = 'withicons-soft3d:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-down */
     case FolderDown = 'withicons-soft3d:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-git */
+    case FolderGit = 'withicons-soft3d:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-heart */
+    case FolderHeart = 'withicons-soft3d:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-input */
+    case FolderInput = 'withicons-soft3d:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-kanban */
+    case FolderKanban = 'withicons-soft3d:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-key */
+    case FolderKey = 'withicons-soft3d:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-lock */
     case FolderLock = 'withicons-soft3d:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-open */
     case FolderOpen = 'withicons-soft3d:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-output */
+    case FolderOutput = 'withicons-soft3d:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-pen */
+    case FolderPen = 'withicons-soft3d:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-plus */
     case FolderPlus = 'withicons-soft3d:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-search */
     case FolderSearch = 'withicons-soft3d:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-sync */
+    case FolderSync = 'withicons-soft3d:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:folder-tree */
     case FolderTree = 'withicons-soft3d:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:footprints */
     case Footprints = 'withicons-soft3d:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:forklift */
+    case Forklift = 'withicons-soft3d:forklift';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:forward */
     case Forward = 'withicons-soft3d:forward';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:french-fries */
+    case FrenchFries = 'withicons-soft3d:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:frown */
     case Frown = 'withicons-soft3d:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:git-branch-plus */
     case GitBranchPlus = 'withicons-soft3d:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:git-cherry-pick */
+    case GitCherryPick = 'withicons-soft3d:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:git-commit */
     case GitCommit = 'withicons-soft3d:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:grid-2x2 */
     case Grid_2x2 = 'withicons-soft3d:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:grid-3x3 */
+    case Grid_3x3 = 'withicons-soft3d:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:grip-horizontal */
     case GripHorizontal = 'withicons-soft3d:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:gulal */
     case Gulal = 'withicons-soft3d:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ham */
+    case Ham = 'withicons-soft3d:ham';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hammer */
     case Hammer = 'withicons-soft3d:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hand-coins */
     case HandCoins = 'withicons-soft3d:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hand-grab */
+    case HandGrab = 'withicons-soft3d:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hand-heart */
     case HandHeart = 'withicons-soft3d:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hand-helping */
+    case HandHelping = 'withicons-soft3d:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hand-metal */
+    case HandMetal = 'withicons-soft3d:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hand-sanitizer */
+    case HandSanitizer = 'withicons-soft3d:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:handshake */
     case Handshake = 'withicons-soft3d:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:heading-3 */
     case Heading_3 = 'withicons-soft3d:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:heading-4 */
+    case Heading_4 = 'withicons-soft3d:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:headphones */
     case Headphones = 'withicons-soft3d:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:history */
     case History = 'withicons-soft3d:history';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hockey */
+    case Hockey = 'withicons-soft3d:hockey';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:holi-splash */
     case HoliSplash = 'withicons-soft3d:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hospital */
     case Hospital = 'withicons-soft3d:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hospital-bed */
+    case HospitalBed = 'withicons-soft3d:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hot-cocoa */
     case HotCocoa = 'withicons-soft3d:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hot-dog */
+    case HotDog = 'withicons-soft3d:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:hotel */
     case Hotel = 'withicons-soft3d:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ice-cream */
     case IceCream = 'withicons-soft3d:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-soft3d:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:id-card */
     case IdCard = 'withicons-soft3d:id-card';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image */
     case Image = 'withicons-soft3d:image';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-down */
+    case ImageDown = 'withicons-soft3d:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-minus */
+    case ImageMinus = 'withicons-soft3d:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-off */
     case ImageOff = 'withicons-soft3d:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-play */
+    case ImagePlay = 'withicons-soft3d:image-play';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-plus */
     case ImagePlus = 'withicons-soft3d:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-sparkles */
     case ImageSparkles = 'withicons-soft3d:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:image-up */
+    case ImageUp = 'withicons-soft3d:image-up';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:images */
     case Images = 'withicons-soft3d:images';
@@ -1537,6 +1822,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:info-circle */
     case InfoCircle = 'withicons-soft3d:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:iron */
+    case Iron = 'withicons-soft3d:iron';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:italic */
     case Italic = 'withicons-soft3d:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:kanban */
     case Kanban = 'withicons-soft3d:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:kayak */
+    case Kayak = 'withicons-soft3d:kayak';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:key */
     case Key = 'withicons-soft3d:key';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:key-round */
     case KeyRound = 'withicons-soft3d:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:key-square */
+    case KeySquare = 'withicons-soft3d:key-square';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:keyboard */
     case Keyboard = 'withicons-soft3d:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:keyboard-off */
+    case KeyboardOff = 'withicons-soft3d:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:kite */
     case Kite = 'withicons-soft3d:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:laddoo */
     case Laddoo = 'withicons-soft3d:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ladybug */
+    case Ladybug = 'withicons-soft3d:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lamp */
     case Lamp = 'withicons-soft3d:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lamp-ceiling */
+    case LampCeiling = 'withicons-soft3d:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lamp-desk */
     case LampDesk = 'withicons-soft3d:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lamp-floor */
+    case LampFloor = 'withicons-soft3d:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:landmark */
     case Landmark = 'withicons-soft3d:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:layout-list */
     case LayoutList = 'withicons-soft3d:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-soft3d:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:layout-template */
     case LayoutTemplate = 'withicons-soft3d:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:leaf */
     case Leaf = 'withicons-soft3d:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:leafy-green */
+    case LeafyGreen = 'withicons-soft3d:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:library */
     case Library = 'withicons-soft3d:library';
@@ -1623,6 +1935,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lightbulb-off */
     case LightbulbOff = 'withicons-soft3d:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lighthouse */
+    case Lighthouse = 'withicons-soft3d:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:link */
     case Link = 'withicons-soft3d:link';
@@ -1639,6 +1954,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-checks */
     case ListChecks = 'withicons-soft3d:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-collapse */
+    case ListCollapse = 'withicons-soft3d:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-filter */
     case ListFilter = 'withicons-soft3d:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-plus */
     case ListPlus = 'withicons-soft3d:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-start */
+    case ListStart = 'withicons-soft3d:list-start';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-todo */
     case ListTodo = 'withicons-soft3d:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-tree */
     case ListTree = 'withicons-soft3d:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-video */
+    case ListVideo = 'withicons-soft3d:list-video';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:list-x */
     case ListX = 'withicons-soft3d:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:loader-circle */
     case LoaderCircle = 'withicons-soft3d:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-soft3d:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:locate-fixed */
     case LocateFixed = 'withicons-soft3d:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lunar-drum */
     case LunarDrum = 'withicons-soft3d:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:lungs */
+    case Lungs = 'withicons-soft3d:lungs';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:magnet */
     case Magnet = 'withicons-soft3d:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:map-pin-check */
     case MapPinCheck = 'withicons-soft3d:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:map-pin-house */
+    case MapPinHouse = 'withicons-soft3d:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:map-pin-off */
     case MapPinOff = 'withicons-soft3d:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:map-pin-plus */
     case MapPinPlus = 'withicons-soft3d:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:map-pinned */
+    case MapPinned = 'withicons-soft3d:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:marigold */
     case Marigold = 'withicons-soft3d:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:megaphone */
     case Megaphone = 'withicons-soft3d:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:megaphone-off */
+    case MegaphoneOff = 'withicons-soft3d:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:meh */
     case Meh = 'withicons-soft3d:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-more */
     case MessageCircleMore = 'withicons-soft3d:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-off */
+    case MessageCircleOff = 'withicons-soft3d:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-plus */
     case MessageCirclePlus = 'withicons-soft3d:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-question */
     case MessageCircleQuestion = 'withicons-soft3d:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-reply */
+    case MessageCircleReply = 'withicons-soft3d:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-warning */
+    case MessageCircleWarning = 'withicons-soft3d:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-circle-x */
+    case MessageCircleX = 'withicons-soft3d:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square */
     case MessageSquare = 'withicons-soft3d:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square-dot */
     case MessageSquareDot = 'withicons-soft3d:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square-heart */
+    case MessageSquareHeart = 'withicons-soft3d:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square-more */
+    case MessageSquareMore = 'withicons-soft3d:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square-plus */
     case MessageSquarePlus = 'withicons-soft3d:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square-quote */
+    case MessageSquareQuote = 'withicons-soft3d:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:message-square-text */
     case MessageSquareText = 'withicons-soft3d:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:messages */
     case Messages = 'withicons-soft3d:messages';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:messages-square */
+    case MessagesSquare = 'withicons-soft3d:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:mic-2 */
+    case Mic_2 = 'withicons-soft3d:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:mic-vocal */
     case MicVocal = 'withicons-soft3d:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:monitor */
     case Monitor = 'withicons-soft3d:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:monitor-check */
+    case MonitorCheck = 'withicons-soft3d:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:monitor-off */
     case MonitorOff = 'withicons-soft3d:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:monitor-play */
+    case MonitorPlay = 'withicons-soft3d:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:monitor-smartphone */
     case MonitorSmartphone = 'withicons-soft3d:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:monitor-speaker */
+    case MonitorSpeaker = 'withicons-soft3d:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:moon */
     case Moon = 'withicons-soft3d:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:move */
     case Move = 'withicons-soft3d:move';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:move-diagonal */
+    case MoveDiagonal = 'withicons-soft3d:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:mushroom */
     case Mushroom = 'withicons-soft3d:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:music-note */
     case MusicNote = 'withicons-soft3d:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:music-off */
+    case MusicOff = 'withicons-soft3d:music-off';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:navigation */
     case Navigation = 'withicons-soft3d:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:octagon-x */
     case OctagonX = 'withicons-soft3d:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:octopus */
+    case Octopus = 'withicons-soft3d:octopus';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:oven */
     case Oven = 'withicons-soft3d:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:package-plus */
     case PackagePlus = 'withicons-soft3d:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:package-search */
+    case PackageSearch = 'withicons-soft3d:package-search';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:package-x */
     case PackageX = 'withicons-soft3d:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:panel-bottom */
     case PanelBottom = 'withicons-soft3d:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:panel-left */
+    case PanelLeft = 'withicons-soft3d:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:panel-left-close */
     case PanelLeftClose = 'withicons-soft3d:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:paw-print */
     case PawPrint = 'withicons-soft3d:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:peach */
+    case Peach = 'withicons-soft3d:peach';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:peacock-feather */
     case PeacockFeather = 'withicons-soft3d:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pear */
+    case Pear = 'withicons-soft3d:pear';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pen-line */
     case PenLine = 'withicons-soft3d:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pencil */
     case Pencil = 'withicons-soft3d:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pencil-off */
+    case PencilOff = 'withicons-soft3d:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pencil-ruler */
     case PencilRuler = 'withicons-soft3d:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:percent */
     case Percent = 'withicons-soft3d:percent';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:person-cycling */
+    case PersonCycling = 'withicons-soft3d:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:person-dancing */
+    case PersonDancing = 'withicons-soft3d:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:person-running */
     case PersonRunning = 'withicons-soft3d:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:person-swimming */
     case PersonSwimming = 'withicons-soft3d:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:person-walking */
+    case PersonWalking = 'withicons-soft3d:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:phone */
     case Phone = 'withicons-soft3d:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:phone-outgoing */
     case PhoneOutgoing = 'withicons-soft3d:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:phone-plus */
+    case PhonePlus = 'withicons-soft3d:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:piano */
     case Piano = 'withicons-soft3d:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pin-off */
     case PinOff = 'withicons-soft3d:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pinata */
+    case Pinata = 'withicons-soft3d:pinata';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pipette */
     case Pipette = 'withicons-soft3d:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:plum-blossom */
     case PlumBlossom = 'withicons-soft3d:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:plumbob */
+    case Plumbob = 'withicons-soft3d:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:plus */
     case Plus = 'withicons-soft3d:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:popcorn */
     case Popcorn = 'withicons-soft3d:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:postcard */
+    case Postcard = 'withicons-soft3d:postcard';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:potted-plant */
     case PottedPlant = 'withicons-soft3d:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:presentation */
     case Presentation = 'withicons-soft3d:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:pretzel */
+    case Pretzel = 'withicons-soft3d:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:printer */
     case Printer = 'withicons-soft3d:printer';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:printer-check */
+    case PrinterCheck = 'withicons-soft3d:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:projector */
     case Projector = 'withicons-soft3d:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rangoli-pattern */
     case RangoliPattern = 'withicons-soft3d:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rat */
+    case Rat = 'withicons-soft3d:rat';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:receipt */
     case Receipt = 'withicons-soft3d:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:redo */
     case Redo = 'withicons-soft3d:redo';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:redo-2 */
+    case Redo_2 = 'withicons-soft3d:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:refresh */
     case Refresh = 'withicons-soft3d:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rocket */
     case Rocket = 'withicons-soft3d:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:roller-coaster */
+    case RollerCoaster = 'withicons-soft3d:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rolling-pin */
     case RollingPin = 'withicons-soft3d:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rose-bouquet */
     case RoseBouquet = 'withicons-soft3d:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rotate-3d */
+    case Rotate_3d = 'withicons-soft3d:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rotate-ccw */
     case RotateCcw = 'withicons-soft3d:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rss */
     case Rss = 'withicons-soft3d:rss';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:rugby */
+    case Rugby = 'withicons-soft3d:rugby';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ruler */
     case Ruler = 'withicons-soft3d:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:scan-face */
     case ScanFace = 'withicons-soft3d:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:scan-line */
+    case ScanLine = 'withicons-soft3d:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:scan-qr-code */
+    case ScanQrCode = 'withicons-soft3d:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:scan-search */
     case ScanSearch = 'withicons-soft3d:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:screen-share */
     case ScreenShare = 'withicons-soft3d:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:screen-share-off */
+    case ScreenShareOff = 'withicons-soft3d:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:screwdriver */
     case Screwdriver = 'withicons-soft3d:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:send-horizontal */
     case SendHorizontal = 'withicons-soft3d:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:send-to-back */
+    case SendToBack = 'withicons-soft3d:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:server */
     case Server = 'withicons-soft3d:server';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:server-cog */
     case ServerCog = 'withicons-soft3d:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:server-crash */
+    case ServerCrash = 'withicons-soft3d:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:server-off */
     case ServerOff = 'withicons-soft3d:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shield-alert */
     case ShieldAlert = 'withicons-soft3d:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shield-ban */
+    case ShieldBan = 'withicons-soft3d:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shield-check */
     case ShieldCheck = 'withicons-soft3d:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-soft3d:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shield-half */
     case ShieldHalf = 'withicons-soft3d:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shirt */
     case Shirt = 'withicons-soft3d:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shoe */
+    case Shoe = 'withicons-soft3d:shoe';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shopping-bag */
     case ShoppingBag = 'withicons-soft3d:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-soft3d:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shopping-cart-x */
+    case ShoppingCartX = 'withicons-soft3d:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shovel */
     case Shovel = 'withicons-soft3d:shovel';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shower-head */
     case ShowerHead = 'withicons-soft3d:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shrimp */
+    case Shrimp = 'withicons-soft3d:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:shuffle */
     case Shuffle = 'withicons-soft3d:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:signal */
     case Signal = 'withicons-soft3d:signal';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:signal-high */
+    case SignalHigh = 'withicons-soft3d:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:signal-zero */
+    case SignalZero = 'withicons-soft3d:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:signature */
     case Signature = 'withicons-soft3d:signature';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:signpost */
     case Signpost = 'withicons-soft3d:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sim-card */
+    case SimCard = 'withicons-soft3d:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:siren */
     case Siren = 'withicons-soft3d:siren';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:skateboard */
+    case Skateboard = 'withicons-soft3d:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:skip-back */
     case SkipBack = 'withicons-soft3d:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sliders */
     case Sliders = 'withicons-soft3d:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-soft3d:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:smartphone */
     case Smartphone = 'withicons-soft3d:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:smartphone-charging */
     case SmartphoneCharging = 'withicons-soft3d:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:smartphone-lock */
+    case SmartphoneLock = 'withicons-soft3d:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:smartphone-message */
     case SmartphoneMessage = 'withicons-soft3d:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:smile-plus */
     case SmilePlus = 'withicons-soft3d:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:snail */
+    case Snail = 'withicons-soft3d:snail';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:snake */
+    case Snake = 'withicons-soft3d:snake';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:snow-globe */
     case SnowGlobe = 'withicons-soft3d:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:snowboard */
+    case Snowboard = 'withicons-soft3d:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:snowflake */
     case Snowflake = 'withicons-soft3d:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:split */
     case Split = 'withicons-soft3d:split';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:spray-can */
+    case SprayCan = 'withicons-soft3d:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sprout */
     case Sprout = 'withicons-soft3d:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:square-minus */
     case SquareMinus = 'withicons-soft3d:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:square-play */
+    case SquarePlay = 'withicons-soft3d:square-play';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:square-plus */
     case SquarePlus = 'withicons-soft3d:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-soft3d:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:square-terminal */
     case SquareTerminal = 'withicons-soft3d:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:square-x */
     case SquareX = 'withicons-soft3d:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:squirrel */
+    case Squirrel = 'withicons-soft3d:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:stamp */
     case Stamp = 'withicons-soft3d:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sun-moon */
     case SunMoon = 'withicons-soft3d:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sun-snow */
+    case SunSnow = 'withicons-soft3d:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:sunrise */
     case Sunrise = 'withicons-soft3d:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:superscript */
     case Superscript = 'withicons-soft3d:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:surfboard */
+    case Surfboard = 'withicons-soft3d:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:surprised */
     case Surprised = 'withicons-soft3d:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tablet */
     case Tablet = 'withicons-soft3d:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tablet-smartphone */
+    case TabletSmartphone = 'withicons-soft3d:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:taco */
+    case Taco = 'withicons-soft3d:taco';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tag */
     case Tag = 'withicons-soft3d:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:text-cursor-input */
     case TextCursorInput = 'withicons-soft3d:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:text-quote */
+    case TextQuote = 'withicons-soft3d:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:text-search */
     case TextSearch = 'withicons-soft3d:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ticket */
     case Ticket = 'withicons-soft3d:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ticket-check */
+    case TicketCheck = 'withicons-soft3d:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ticket-percent */
     case TicketPercent = 'withicons-soft3d:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tickets-plane */
+    case TicketsPlane = 'withicons-soft3d:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:timer */
     case Timer = 'withicons-soft3d:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:timer-reset */
     case TimerReset = 'withicons-soft3d:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:toaster */
+    case Toaster = 'withicons-soft3d:toaster';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:toggle */
     case Toggle = 'withicons-soft3d:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:toggle-right */
+    case ToggleRight = 'withicons-soft3d:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:toilet */
     case Toilet = 'withicons-soft3d:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tornado */
     case Tornado = 'withicons-soft3d:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tractor */
+    case Tractor = 'withicons-soft3d:tractor';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:traffic-cone */
     case TrafficCone = 'withicons-soft3d:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:train */
     case Train = 'withicons-soft3d:train';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tram-front */
+    case TramFront = 'withicons-soft3d:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:trash */
     case Trash = 'withicons-soft3d:trash';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:trash-2 */
     case Trash_2 = 'withicons-soft3d:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:trash-x */
+    case TrashX = 'withicons-soft3d:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tree-deciduous */
     case TreeDeciduous = 'withicons-soft3d:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:trending-up */
     case TrendingUp = 'withicons-soft3d:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:trending-up-down */
+    case TrendingUpDown = 'withicons-soft3d:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:triangle */
     case Triangle = 'withicons-soft3d:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:truck */
     case Truck = 'withicons-soft3d:truck';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:trumpet */
+    case Trumpet = 'withicons-soft3d:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:turtle */
     case Turtle = 'withicons-soft3d:turtle';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tv */
     case Tv = 'withicons-soft3d:tv';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:tv-minimal */
+    case TvMinimal = 'withicons-soft3d:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:type */
     case Type = 'withicons-soft3d:type';
@@ -2800,11 +3355,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:umbrella */
     case Umbrella = 'withicons-soft3d:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:umbrella-off */
+    case UmbrellaOff = 'withicons-soft3d:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:underline */
     case Underline = 'withicons-soft3d:underline';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:undo */
     case Undo = 'withicons-soft3d:undo';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:undo-2 */
+    case Undo_2 = 'withicons-soft3d:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:ungroup */
     case Ungroup = 'withicons-soft3d:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-heart */
     case UserHeart = 'withicons-soft3d:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-key */
+    case UserKey = 'withicons-soft3d:user-key';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-lock */
     case UserLock = 'withicons-soft3d:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-round */
     case UserRound = 'withicons-soft3d:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-round-check */
+    case UserRoundCheck = 'withicons-soft3d:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-round-plus */
+    case UserRoundPlus = 'withicons-soft3d:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:user-search */
     case UserSearch = 'withicons-soft3d:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:users-round */
     case UsersRound = 'withicons-soft3d:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:users-x */
+    case UsersX = 'withicons-soft3d:users-x';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:utensils */
     case Utensils = 'withicons-soft3d:utensils';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:utensils-crossed */
     case UtensilsCrossed = 'withicons-soft3d:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:vacuum */
+    case Vacuum = 'withicons-soft3d:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:variable */
     case Variable = 'withicons-soft3d:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:video-plus */
     case VideoPlus = 'withicons-soft3d:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:violin */
+    case Violin = 'withicons-soft3d:violin';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:virus */
     case Virus = 'withicons-soft3d:virus';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:voicemail */
     case Voicemail = 'withicons-soft3d:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:volcano */
+    case Volcano = 'withicons-soft3d:volcano';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:volleyball */
     case Volleyball = 'withicons-soft3d:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:vr-headset */
     case VrHeadset = 'withicons-soft3d:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:walkie-talkie */
+    case WalkieTalkie = 'withicons-soft3d:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:wallet */
     case Wallet = 'withicons-soft3d:wallet';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:wallet-cards */
     case WalletCards = 'withicons-soft3d:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:wallet-minimal */
+    case WalletMinimal = 'withicons-soft3d:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:wand */
     case Wand = 'withicons-soft3d:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:water-balloon */
     case WaterBalloon = 'withicons-soft3d:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:watermelon */
+    case Watermelon = 'withicons-soft3d:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:waves */
     case Waves = 'withicons-soft3d:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsSoft3d: string
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:weight */
     case Weight = 'withicons-soft3d:weight';
 
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:whale */
+    case Whale = 'withicons-soft3d:whale';
+
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:wheat */
     case Wheat = 'withicons-soft3d:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:whistle */
+    case Whistle = 'withicons-soft3d:whistle';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:wifi */
     case Wifi = 'withicons-soft3d:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsSoft3d: string
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:workflow */
     case Workflow = 'withicons-soft3d:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:worm */
+    case Worm = 'withicons-soft3d:worm';
 
     /** @see https://icones.js.org/collection/withicons-soft3d?icon=withicons-soft3d:worried */
     case Worried = 'withicons-soft3d:worried';
